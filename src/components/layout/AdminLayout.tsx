@@ -51,7 +51,7 @@ export default function AdminLayout() {
       {/* 侧边栏 */}
       <div className="fixed inset-y-0 left-0 w-64 bg-white shadow-lg">
         <div className="flex h-16 items-center justify-center border-b">
-          <h1 className="text-xl font-bold text-gray-800">新华都培训考试平台</h1>
+          <h1 className="text-xl font-bold text-gray-800">智能培训考试系统</h1>
         </div>
         
         <nav className="mt-6 space-y-1">

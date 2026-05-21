@@ -1,5 +1,5 @@
 ############################################
-# Antigravity: single image (FE+BE)
+# Training Exam System: single image (FE+BE)
 # - Build frontend to dist/
 # - Run FastAPI to serve /api, /uploads, and dist/ (mounted at "/")
 #

@@ -14,4 +14,4 @@ Please open a [GitHub Security Advisory](https://github.com/thao921228/Intellige
 
 ## Sample data
 
-The public repository ships with fictional users in `server/data/users_*.csv` (`@example.com` only). Replace with your own data for real deployments.
+The public repository ships with fictional users in `server/data/users_seed.csv` (`@example.com` only). Replace with your own data for real deployments.

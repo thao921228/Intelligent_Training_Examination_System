@@ -125,7 +125,8 @@
 
 | 文件 | 说明 |
 |------|------|
-| **backend-migration-analysis.md** | 后端迁移分析：哪些数据建议迁到 PostgreSQL、表结构建议、迁移顺序。 |
+| **USER_GUIDE.md** | 管理员与员工端功能使用说明。 |
+| **file-storage-design.md** | 对象存储与课程文件本地缓冲设计。 |
 | **PROJECT_STRUCTURE.md** | 本文件，项目目录与文件说明。 |
 
 ---
@@ -133,7 +134,7 @@
 ## 数据与运行方式小结
 
 - **用户与认证**：后端 PostgreSQL（users 表），前端通过 authApi + authStore。
-- **课程/考试/进度等**：目前在前端 localStorage（dataService），可按 docs/backend-migration-analysis.md 逐步迁到后端。
-- **文件**：上传到后端 `server/uploads/`，课程/课时中引用 URL。
+- **课程/考试/题库/进度等**：后端 PostgreSQL + REST API，前端通过 courseApi、examApi 等访问。
+- **文件**：默认本地 `server/uploads/`，可配置阿里云 OSS。
 - **前端开发**：`npm run dev`（端口 3000，API 代理到 4000）。
 - **后端开发**：`./scripts/start-server.sh` 或 `.venv/bin/python3 server/app.py`（端口 4000，依赖 `.env` 中的 PostgreSQL 配置）。

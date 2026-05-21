@@ -2,16 +2,16 @@
 # 宿主机挂载模式：将宿主机目录映射到 /app，可直接修改代码、配置和上传文件。
 #
 # 使用方式：
-#   1. 先准备宿主机目录：bash scripts/prepare-host-dir.sh /data/antigravity
-#   2. 修改下方 HOST_DATA_DIR 为实际宿主机路径
-#   3. 编辑 /data/antigravity/.env 填写数据库等配置
+#   1. 复制 .env.example 为 .env 并填写数据库等配置
+#   2. docker compose up -d --build
+# 宿主机挂载模式（可选）：bash scripts/prepare-host-dir.sh /data/trainexam
 #   4. docker compose up -d
 
 services:
   app:
     build: .
-    image: antigravity:latest
-    container_name: antigravity
+    image: trainexam:latest
+    container_name: trainexam
     restart: unless-stopped
     ports:
       - "${APP_PORT:-4000}:4000"
@@ -25,5 +25,5 @@ services:
       UPLOAD_DIR: "uploads"
     volumes:
       # 宿主机目录挂载到 /app —— 代码、配置、上传文件全部在宿主机可编辑
-      # 默认 /data/antigravity，可通过 HOST_DATA_DIR 环境变量覆盖
-      - ${HOST_DATA_DIR:-/data/antigravity}:/app
+      # 默认 /data/trainexam，可通过 HOST_DATA_DIR 环境变量覆盖
+      - ${HOST_DATA_DIR:-/data/trainexam}:/app

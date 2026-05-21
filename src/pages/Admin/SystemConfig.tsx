@@ -59,7 +59,7 @@ const DEFAULT_SSO_SETTINGS: SsoSettings = {
   enabled: false,
   algorithm: 'HS256',
   issuer: 'external-system',
-  audience: 'antigravity',
+  audience: 'training-exam',
   employeeIdClaim: 'employeeId',
   maxSkewSeconds: 120,
   autoCreateUser: false,

@@ -2,12 +2,12 @@
 # 在宿主机上准备挂载目录，将 server/ + dist/ + .env 复制到目标路径。
 # 容器启动时把此目录挂载到 /app，所有文件可在宿主机直接修改。
 #
-# 用法：bash scripts/prepare-host-dir.sh /data/antigravity [--use-existing-dist]
+# 用法：bash scripts/prepare-host-dir.sh /data/trainexam [--use-existing-dist]
 # 参数1：宿主机目标目录（绝对路径）
 # 参数2：可选 --use-existing-dist，跳过前端构建直接用已有 dist/
 
 set -e
-TARGET="${1:?用法: $0 <宿主机目标目录，如 /data/antigravity> [--use-existing-dist]}"
+TARGET="${1:?用法: $0 <宿主机目标目录，如 /data/trainexam> [--use-existing-dist]}"
 USE_EXISTING_DIST="${2:-}"
 REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 
@@ -70,11 +70,11 @@ echo "    docker compose up -d"
 echo ""
 echo "  方式二（docker run）："
 echo "    docker run -d \\"
-echo "      --name antigravity \\"
+echo "      --name trainexam \\"
 echo "      --restart unless-stopped \\"
 echo "      -p 4000:4000 \\"
 echo "      --env-file $TARGET/.env \\"
 echo "      -e HOST=0.0.0.0 -e PORT=4000 \\"
 echo "      -v $TARGET:/app \\"
-echo "      antigravity:latest"
+echo "      trainexam:latest"
 echo "=========================================="

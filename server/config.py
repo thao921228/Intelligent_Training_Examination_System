@@ -31,7 +31,7 @@ if not DATABASE_URL and DB_USER:
     )
 
 # JWT
-JWT_SECRET = os.getenv("JWT_SECRET", "antigravity-jwt-secret-change-in-production")
+JWT_SECRET = os.getenv("JWT_SECRET", "change-me-in-production-use-a-long-random-string")
 
 # 上传目录（相对 server 目录）
 _upload_dir = os.getenv("UPLOAD_DIR", "uploads").strip()
