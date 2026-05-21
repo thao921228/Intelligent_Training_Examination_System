@@ -6,6 +6,30 @@ Enterprise training and examination platform: course management, lesson learning
 
 **Stack:** React 18 · TypeScript · Vite · FastAPI · PostgreSQL
 
+**Repository:** https://github.com/thao921228/Intelligent_Training_Examination_System
+
+---
+
+## Screenshots
+
+### Course & lesson management (Admin)
+
+Tree-structured course folders, per-lesson uploads (PDF / Word / PPT / video), optional tab-switch detection during study, and attendance tools.
+
+![Course and lesson management](docs/screenshots/course-lesson-management.png)
+
+### AI exam generation (Admin)
+
+Configure difficulty, question counts, and custom prompts; generate single-choice, multiple-choice, and true/false questions via an OpenAI-compatible LLM API. Also supports manual editing, bulk upload, and question-bank import.
+
+![AI exam generation](docs/screenshots/ai-exam-generation.png)
+
+### Employee learning portal
+
+Video and document preview, learning time tracking, gated lesson exams, and course comments.
+
+![Employee learning portal](docs/screenshots/employee-learning.png)
+
 ---
 
 ## Features
@@ -121,6 +145,12 @@ MIT — see [LICENSE](LICENSE).
 ### 智能培训考试系统
 
 面向企业的培训与考试一体化系统，支持课程/课时、考试与题库、AI 出题、评论与学习进度等。
+
+### 界面预览
+
+| 管理端 · 课时管理 | 管理端 · AI 出题 | 员工端 · 课程学习 |
+|:---:|:---:|:---:|
+| ![课时管理](docs/screenshots/course-lesson-management.png) | ![AI出题](docs/screenshots/ai-exam-generation.png) | ![课程学习](docs/screenshots/employee-learning.png) |
 
 ### 快速开始
 

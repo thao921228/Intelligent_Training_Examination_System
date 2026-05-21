@@ -127,6 +127,7 @@
 |------|------|
 | **USER_GUIDE.md** | 管理员与员工端功能使用说明。 |
 | **file-storage-design.md** | 对象存储与课程文件本地缓冲设计。 |
+| **screenshots/** | README 展示用界面截图。 |
 | **PROJECT_STRUCTURE.md** | 本文件，项目目录与文件说明。 |
 
 ---
