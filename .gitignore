@@ -1,0 +1,39 @@
+# 环境变量（含数据库账号密码，勿提交）
+.env
+
+# Python 虚拟环境
+.venv/
+__pycache__/
+*.pyc
+
+# 后端上传文件（可按需保留不提交）
+server/uploads/
+server/file_cache/
+
+# 前端构建产物
+dist/
+
+# Cursor / 本地工具生成（勿提交）
+installation_id
+mcp_config.json
+
+# macOS
+.DS_Store
+
+# 本地/IDE 生成目录（勿提交）
+brain/
+browser_recordings/
+annotations/
+context_state/
+conversations/
+html_artifacts/
+implicit/
+knowledge/
+playground/
+prompting/
+node_modules
+
+# 本地打包镜像/备份，勿提交
+*.tar
+*.tar.gz
+闪屏.mp4

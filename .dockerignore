@@ -1,0 +1,11 @@
+node_modules
+dist
+.venv
+.pytest_cache
+__pycache__
+*.pyc
+.git
+.DS_Store
+server/uploads
+server/file_cache
+agent-transcripts

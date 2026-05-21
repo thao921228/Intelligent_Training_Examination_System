@@ -1,0 +1,29 @@
+# PostgreSQL 由外部部署，数据库连接从 .env 读取。
+# 宿主机挂载模式：将宿主机目录映射到 /app，可直接修改代码、配置和上传文件。
+#
+# 使用方式：
+#   1. 先准备宿主机目录：bash scripts/prepare-host-dir.sh /data/antigravity
+#   2. 修改下方 HOST_DATA_DIR 为实际宿主机路径
+#   3. 编辑 /data/antigravity/.env 填写数据库等配置
+#   4. docker compose up -d
+
+services:
+  app:
+    build: .
+    image: antigravity:latest
+    container_name: antigravity
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-4000}:4000"
+    env_file:
+      - .env
+    environment:
+      HOST: 0.0.0.0
+      PORT: 4000
+      CORS_ORIGINS: "*"
+      STORAGE_TYPE: "${STORAGE_TYPE:-local}"
+      UPLOAD_DIR: "uploads"
+    volumes:
+      # 宿主机目录挂载到 /app —— 代码、配置、上传文件全部在宿主机可编辑
+      # 默认 /data/antigravity，可通过 HOST_DATA_DIR 环境变量覆盖
+      - ${HOST_DATA_DIR:-/data/antigravity}:/app
